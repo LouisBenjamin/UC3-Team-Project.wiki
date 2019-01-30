@@ -3,4 +3,9 @@ January 25, 2019:
     We had our first weekly meeting on January 25th after the tutorial.The meeting lasted approximately an hour.The main purpose of that meeting was discuss task about the sprint 1. In the beginning of the meeting, we were providing information about the Git hub account.Some of us didn't have any Git hub account or didn't have any knowledge about the Git hub.Therefore Louis-Benjamin Durocher was helping everybody how to create a Git hub.He also created a repository with master branch UC3-Team-Project. After creating that, he was adding every member of the team as contributor. 
    We also decided to break down the task for sprint 1 by creating different issues in Git hub.Everyone was assigned to update README.md to update their information.We also decide to create different issue about the user story.
    In our first scrum, we were trying to find way communicate with each other. Therefore at first we created FB group, then 
-we also started to use Discord. After using Discord, everyone decided to use Discord for communication.So even though our FB group is active, we not using it and some of our team member suggesting to close the FB group SOEN341    
+we also started to use Discord. After using Discord, everyone decided to use Discord for communication.So even though our FB group is active, we not using it and some of our team member suggesting to close the FB group SOEN341. 
+
+
+January 30, 2019:  
+ 
+The meeting lasted around half an hour. The purpose of that meeting was to plan for sprint 2. Firstly, we asked professor if it is required to create sub stories for user stories. He told us, we just need to create tasks for user stories. Sub stories are used for epic user stories. Hence, we are working on creating tasks for the user stories and updating any files if necessary.   
