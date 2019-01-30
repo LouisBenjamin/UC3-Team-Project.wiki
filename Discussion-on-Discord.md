@@ -17,7 +17,7 @@
 * More on instructions/requirements of Sprint 1
 * Tutorial on Git/GitHub
 
-# Week of Feb 1st (end of Sprint 1!)
+# Week of Feb 1st (End of Sprint 1!)
 ## Mon 28
 * Product format (website vs other possibilities)
 * Confirm use of Java
