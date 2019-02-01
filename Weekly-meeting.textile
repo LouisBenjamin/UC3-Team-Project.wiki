@@ -1,3 +1,20 @@
+**February 8, 2019** 
+
+
+***
+
+
+**February 1, 2019** 
+
+
+***
+
+**January 30, 2019** 
+ 
+The meeting lasted around half an hour. The purpose of that meeting was to plan for sprint 2. Firstly, we asked professor if it is required to create sub stories for user stories. He told us, we just need to create tasks for user stories. Sub stories are used for epic user stories. Hence, we are working on creating tasks for the user stories and updating any files if necessary.  
+
+***
+
 **January 25, 2019**
 
   
@@ -6,8 +23,6 @@
    In our first scrum, we were trying to find way communicate with each other. Therefore at first we created FB group, then 
 we also started to use Discord. After using Discord, everyone decided to use Discord for communication.So even though our FB group is active, we not using it and some of our team member suggesting to close the FB group SOEN341. 
 
-***
 
-**January 30, 2019** 
+
  
-The meeting lasted around half an hour. The purpose of that meeting was to plan for sprint 2. Firstly, we asked professor if it is required to create sub stories for user stories. He told us, we just need to create tasks for user stories. Sub stories are used for epic user stories. Hence, we are working on creating tasks for the user stories and updating any files if necessary.   
