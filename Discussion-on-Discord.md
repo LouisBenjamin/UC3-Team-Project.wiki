@@ -2,8 +2,8 @@
 ## Fri 25
 * Invites for everyone to join Discord server
 * TA instructions for Sprint 1
-** Core features as User Stories
-** Wiki page to record meetings
+* * Core features as User Stories
+* * Wiki page to record meetings
 * Tutorial on Git/GitHub
 
 ## Sat 26
@@ -11,9 +11,9 @@
 
 ## Sun 27
 * Programming languages
-** PHP vs Java
-** Frameworks
-** Experience vs Ease of learning/using
+* * PHP vs Java
+* * Frameworks
+* * Experience vs Ease of learning/using
 * More on instructions/requirements of Sprint 1
 * Tutorial on Git/GitHub
 
@@ -22,9 +22,9 @@
 * Product format (website vs other possibilities)
 * Confirm use of Java
 * Prompt tasks for: 
-** updates on read.me
-** wiki creation
-** planning Sprint 2 (Sub Stories & Tasks)
+* * updates on read.me
+* * wiki creation
+* * planning Sprint 2 (Sub Stories & Tasks)
 * Tutorial on Git/GitHub
 * Tentative meeting time on Wed 30
 
