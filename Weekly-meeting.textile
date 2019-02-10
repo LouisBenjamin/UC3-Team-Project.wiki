@@ -7,15 +7,19 @@
 **February 1, 2019** 
  We had team meeting after the sprint 1 demo. The meeting lasted around 45 minutes.We mainly discussed the task of the sprint 2. We were also debating about programming languages, we are going to use for the project. We also discussed about the database languages, we are going to use. Everybody was agreed to use MySQL for the database languages, however we had little discussion about the java spring framework and php but at the end majority of the team member wanted to use php for our back-end languages. We also decided to use html,css, and java script for our front-end languages.  For server, we agreed to use XAMPP. At the end of the meeting, we split up the whole team for the front-end and back-end task.Below is the team members list for front-end and back-end
 
-    Front-end                                           Back-end
-Jérémie Chouteau-Lapierre                           Harrison Ahn
-Mustafa Amiri                                       Louis-Benjamin Durocher
-Yu Xiang Zhang                                      Muhammad Shah Newaz
-Tashfia Proma                                       Oussama Farhat
-Shivangi Saini                                      Harish Jayasankar
- 
+    Front-end                                          
+Jérémie Chouteau-Lapierre                          
+Mustafa Amiri                                      
+Yu Xiang Zhang                                     
+Tashfia Proma                                      
+Shivangi Saini                                      
 
-
+   Back-end
+Harrison Ahn 
+Louis-Benjamin Durocher
+Muhammad Shah Newaz
+Oussama Farhat
+Harish Jayasankar
 ***
 
 **January 30, 2019** 
