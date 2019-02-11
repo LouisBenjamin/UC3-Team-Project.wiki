@@ -1,5 +1,0 @@
-  Scrum January 18, 2019
- 	
-   We had first scrum after the tutorial on January 18.For the first scrum we in the beginning, we get know each other. We discussed how we can communicate with other, first we decide to create a Facebook group to communicate each other, however one of our teammate Louis-Benjamin Durocher propose us also try Discord. At the end we decide to try both of them.In order to create Facebook group, we provide our e-mail. 
-  We also talked about what we need to do in the Sprint#1 and which programming language everyone willing to work with.
-
