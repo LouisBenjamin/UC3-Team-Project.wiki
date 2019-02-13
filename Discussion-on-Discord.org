@@ -72,3 +72,15 @@
 
 ** Sun 10
 - Database connection issue
+- Home page bootstrap
+- Database access
+- Assess story points and priority for tasks
+- GitHub/Git tutorial
+
+** Mon 11
+- Working login&signup boxes
+- MySQL workbench set up
+- Prompt for a tweet class
+
+** Tue 12
+- 
