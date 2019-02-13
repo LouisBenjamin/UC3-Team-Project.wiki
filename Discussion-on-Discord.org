@@ -86,7 +86,7 @@
 ** Tue 12
 - What was done so far on the project was discussed
 - What  is left to do for sprint #2:
-    - Create a a clickable button (high priority)
+    - Create a a clickable 'Like' button (high priority)
     - Close any remaining issues
 - What we need to start thinking about for sprint #3: 
     - the different pages needed and how they will be displayed
