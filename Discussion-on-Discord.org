@@ -55,4 +55,20 @@
 - Environment setup (XAMPP)
 
 ** Thu 7
-- Login page assigned to Harish and Yu
+- Login Page
+
+** Fri 8
+- SQL set up needed immediately for backend
+- Look for a environment to work with database
+
+** Sat 9
+- Login page set
+- Connect SQL to the login page
+- Cloud setup for database
+- XAMPP setup
+- Review sprint 2 guidelines
+  - Commits referenced
+  - Pull request reviewed
+
+** Sun 10
+- Database connection issue
