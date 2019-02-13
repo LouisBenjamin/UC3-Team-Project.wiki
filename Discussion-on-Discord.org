@@ -84,4 +84,12 @@
 - Prompt for a tweet class
 
 ** Tue 12
-- 
+- What was done so far on the project was discussed
+- What  is left to do for sprint #2:
+    - Create a a clickable button (high priority)
+    - Close any remaining issues
+- What we need to start thinking about for sprint #3: 
+    - the different pages needed and how they will be displayed
+    - another core feature to implement
+- We should all be monitoring the ‘issues’ on GitHub and work on closing them 
+
