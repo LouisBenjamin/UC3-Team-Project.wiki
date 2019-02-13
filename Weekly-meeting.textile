@@ -1,5 +1,28 @@
 **February 8, 2019** 
+Time : 13h -13h45
+Members : Whole Team
 
+During the meeting, the tools for the project and procedures on GitHub were confirmed and explained to the whole team. Tools used:
+- XAMPP : used as a localhost for the website as well as allowing us to use MySQL
+- MySQL Workbench : Database manager
+- PHP : backend
+- HTML/CSS/JS : frontend
+- Use the tutorial we shared as a reference and a tool for everyone
+
+Procedures for all members:
+- No forking on Github for now
+- Cloning the repository to our desktop app (GitHub)
+
+- When working on code
+# Merging the master branch into our branch (desktop app)
+# Pulling newest version to our desktop app
+# Copy/paste the new version to XAMPP/htdocs folder
+# Doing changes locally on our machine (htdocs -> github files)
+# Comitting changes (WITH REFERENCE ON ISSUE) on our branch (desktop app) 
+# Pushing those changes to the Github online
+# Once the changes have been re-verified, ask for a pull request
+
+After that, certain tasks were divide among the members. For the exact division of work, please refer to the issues.
 
 ***
 
