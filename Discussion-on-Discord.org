@@ -77,6 +77,7 @@
 - Assess story points and priority for tasks
 - GitHub/Git tutorial
 
+* Week of Feb 15th
 ** Mon 11
 - Working login&signup boxes
 - MySQL workbench set up
