@@ -22,7 +22,7 @@ Procedures for all members:
 # Pushing those changes to the Github online
 # Once the changes have been re-verified, ask for a pull request
 
-After that, certain tasks were divide among the members. For the exact division of work, please refer to the issues.
+After that, certain tasks were divided among the members. For the exact division of work, please refer to the issues.
 
 ***
 
