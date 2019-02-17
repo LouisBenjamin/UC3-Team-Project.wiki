@@ -21,6 +21,7 @@ Front-end               (Assigned to Tash, Mustafa, Shiv, Yu, Je and Oussama)
 9. Login page must be transferred to new one with same functionality (index.php -> login.php)
 10. Home Page with information on the logged in user (see twitter.com)
 
+***
 
 **February 8, 2019** 
 Time : 13h -13h45
