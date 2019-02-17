@@ -5,8 +5,7 @@ We had a team meeting before sprint 2 demo which lasted for 45 minutes. We discu
 
 1. Like button (Boolean and Like count)             (Assigned to Jay and Harish)
 2. Upload Photo Button                              (Assigned to Jay and Harish)
-3. Login/Logout Session (User must have a 
-   session which will affect the home page)         (Assigned to Harrison and Abir)
+3. Login/Logout Session (User must have a session which will affect the home page)         (Assigned to Harrison and Abir)
 4. Profile Page with information on user            (Assigned to Harrison and Abir) 
 5. Edit Profile page with working modifications     (Assigned to Harrison and Abir)
 
