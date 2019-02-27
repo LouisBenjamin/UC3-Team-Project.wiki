@@ -1,49 +1,76 @@
-* Week of Jan 25
-** Fri 25
-- Invites for everyone to join Discord server
-- TA instructions for Sprint 1
-  - Core features as User Stories
-  - Wiki page to record meetings
-- Tutorial on Git/GitHub
+* Week of Mar 1st
 
-** Sat 26
-- Rename Project on GitHub
+** Mon 25
+- Profile page creation
+- Github use
+  - issue number
+  - fetch/pull/merge
+- Failed conflict resolution -> bugs
 
-** Sun 27
-- Programming languages
-  - PHP vs Java
-  - Frameworks
-  - Experience vs Ease of learning/using
-- More on instructions/requirements of Sprint 1
-- Tutorial on Git/GitHub
+** Tue 26
+- Image upload misbehaviour/fix
+- Code review
 
-* Week of Feb 1st (End of Sprint 1!)
-** Mon 28
-- Product format (website vs other possibilities)
-- Confirm use of Java
-- Prompt tasks for: 
-  - updates on read.me
-  - wiki creation
-  - planning Sprint 2 (Sub Stories & Tasks)
-- Tutorial on Git/GitHub
-- Tentative meeting time on Wed 30
+* Week of Feb 22th
 
-** Tue 29
-- Tutorial on Git/GitHub
-- READ.me & Wiki done
-- planning Sprint 2 (Sub Stories & Tasks)
+** Mon 18
+- Database foreign keys link
+- Columns naming
 
-** Wed 30
-- Assign front/backend tasks to team members
-  - Create roles in Discord
-  - Discussions on preferences for front/backend work
-- Search for API (code reuse analysis)
-- Next meeting time slot
+** Tue 19
+- Database table connections
 
-** Fri 1st
-- Udemy online course resources
-- Reconsider PHP as language choice
-- Call for Travis CI tryout
+** Wed 20
+- Sprint deadline confirmation
+
+** Fri 22
+- Meeting attendance
+
+** Sat 23
+- Front-end work
+  - Sidebar
+  - User info
+
+** Sun 24
+- Front-end feedback
+
+* Week of Feb 15th
+** Mon 11
+- Working login&signup boxes
+- MySQL workbench set up
+- Prompt for a tweet class
+
+** Tue 12
+- What was done so far on the project was discussed
+- What  is left to do for sprint #2:
+    - Create a a clickable 'Like' button (high priority)
+    - Close any remaining issues
+- What we need to start thinking about for sprint #3: 
+    - the different pages needed and how they will be displayed
+    - another core feature to implement
+- We should all be monitoring the ‘issues’ on GitHub and work on closing them 
+
+** Wed 13
+- Next meeting location
+- Wiki update
+- Project progress communication
+  - Core feature breakdown into tasks
+  - Member involvement motivation
+
+** Thu 14
+- Confirm next meeting
+
+** Fri 15
+- Task breakdown and assignees
+- Next meeting announcement
+- Database organization
+  - Follow system
+  - Like system
+  - Foreign keys
+
+** Sun 17
+- Code review necessities and feedback
+- Database new tables
 
 * Week of Feb 8th
 
@@ -76,20 +103,49 @@
 - Database access
 - Assess story points and priority for tasks
 - GitHub/Git tutorial
+* Week of Feb 1st (End of Sprint 1!)
+** Mon 28
+- Product format (website vs other possibilities)
+- Confirm use of Java
+- Prompt tasks for: 
+  - updates on read.me
+  - wiki creation
+  - planning Sprint 2 (Sub Stories & Tasks)
+- Tutorial on Git/GitHub
+- Tentative meeting time on Wed 30
 
-* Week of Feb 15th
-** Mon 11
-- Working login&signup boxes
-- MySQL workbench set up
-- Prompt for a tweet class
+** Tue 29
+- Tutorial on Git/GitHub
+- READ.me & Wiki done
+- planning Sprint 2 (Sub Stories & Tasks)
 
-** Tue 12
-- What was done so far on the project was discussed
-- What  is left to do for sprint #2:
-    - Create a a clickable 'Like' button (high priority)
-    - Close any remaining issues
-- What we need to start thinking about for sprint #3: 
-    - the different pages needed and how they will be displayed
-    - another core feature to implement
-- We should all be monitoring the ‘issues’ on GitHub and work on closing them 
+** Wed 30
+- Assign front/backend tasks to team members
+  - Create roles in Discord
+  - Discussions on preferences for front/backend work
+- Search for API (code reuse analysis)
+- Next meeting time slot
+
+** Fri 1st
+- Udemy online course resources
+- Reconsider PHP as language choice
+- Call for Travis CI tryout
+* Week of Jan 25
+** Fri 25
+- Invites for everyone to join Discord server
+- TA instructions for Sprint 1
+  - Core features as User Stories
+  - Wiki page to record meetings
+- Tutorial on Git/GitHub
+
+** Sat 26
+- Rename Project on GitHub
+
+** Sun 27
+- Programming languages
+  - PHP vs Java
+  - Frameworks
+  - Experience vs Ease of learning/using
+- More on instructions/requirements of Sprint 1
+- Tutorial on Git/GitHub
 
