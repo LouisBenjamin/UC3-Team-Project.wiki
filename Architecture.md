@@ -7,7 +7,7 @@
  - Home Page.
  - Profile Page.
 
-**CONTROLLER**
+ CONTROLLER
 
   -Login authentication.
   -Registration controller.
