@@ -9,19 +9,17 @@
 
  CONTROLLER
   * Login authentication.
-
-  -Registration controller.
-  -Tato post controller. 
-  -Like button controller.
-  -Like count controller.
-  -Follow button controller.
+  * Registration controller.
+  * Tato post controller. 
+  * Like button controller.
+  * Like count controller.
+  * Follow button controller.
 
   MODEL
-
- -follows.
- -likes.
- -tatos.
- -users.
+ * follows.
+ * likes.
+ * tatos.
+ * users.
 
 ***
 
