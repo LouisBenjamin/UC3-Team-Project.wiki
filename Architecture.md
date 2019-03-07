@@ -2,24 +2,24 @@
 
 ![mvc](https://user-images.githubusercontent.com/43228534/53935047-f907d400-4072-11e9-93fd-f16ad85c05d7.png)
 
- VIEW
- * Login/Registration Page.
- * Home Page.
- * Profile Page.
+** VIEW
+ - Login/Registration Page.
+ - Home Page.
+ - Profile Page.
 
- CONTROLLER 
-  *Login authentication.
-  *Registration controller.
-  *Tato post controller. 
-  *Like button controller.
-  *Like count controller.
-  *Follow button controller.
+** CONTROLLER 
+  -Login authentication.
+  -Registration controller.
+  -Tato post controller. 
+  -Like button controller.
+  -Like count controller.
+  -Follow button controller.
 
- MODEL
-  *follows.
-  *likes.
-  *tatos.
-  *users.
+ **MODEL
+ -follows.
+ -likes.
+ -tatos.
+ -users.
 
 ***
 
