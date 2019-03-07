@@ -1,11 +1,11 @@
-**Design Pattern**
+**Architectural Design Pattern**
 
 
-![mvc](https://user-images.githubusercontent.com/43228534/53905522-c3350200-4016-11e9-9b98-e93bb4925f39.png)
+![mvc](https://user-images.githubusercontent.com/43228534/53935047-f907d400-4072-11e9-93fd-f16ad85c05d7.png)
 
 ***
 
-**Architecture Diagram**
+**Client Server and Database Diagram**
 
 ![architecture diagram](https://user-images.githubusercontent.com/47039637/53851847-f7b0ab80-3f8d-11e9-93e5-6ec30a4c32b6.png)
 ***
