@@ -6,6 +6,7 @@
  * Login/Registration Page.
  * Home Page.
  * Profile Page.
+
  CONTROLLER 
   *Login authentication.
   *Registration controller.
@@ -13,11 +14,13 @@
   *Like button controller.
   *Like count controller.
   *Follow button controller.
+
  MODEL
   *follows.
   *likes.
   *tatos.
   *users.
+
 ***
 
 **Client,Server and Database Diagram**
