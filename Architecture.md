@@ -1,8 +1,11 @@
 **Architectural Design Pattern**
 
-
 ![mvc](https://user-images.githubusercontent.com/43228534/53935047-f907d400-4072-11e9-93fd-f16ad85c05d7.png)
 
+# VIEW
+ * Login/Registration Page.
+ * Home Page.
+ * Profile Page.
 ***
 
 **Client Server and Database Diagram**
