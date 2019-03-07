@@ -7,9 +7,9 @@
  - Home Page.
  - Profile Page.
 
- **CONTROLLER**
+ CONTROLLER
 
-  -Login authentication.
+  *Login authentication.
 
   -Registration controller.
   -Tato post controller. 
