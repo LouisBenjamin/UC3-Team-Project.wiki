@@ -10,6 +10,7 @@
  CONTROLLER
 
   -Login authentication.
+
   -Registration controller.
   -Tato post controller. 
   -Like button controller.
