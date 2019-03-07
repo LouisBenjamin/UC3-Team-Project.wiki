@@ -16,7 +16,8 @@
   -Like count controller.
   -Follow button controller.
 
-** MODEL**
+  MODEL
+
  -follows.
  -likes.
  -tatos.
