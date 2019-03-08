@@ -25,6 +25,6 @@
 
 **Client,Server and Database Diagram**
 
-![architecture diagram](https://user-images.githubusercontent.com/47039637/53851847-f7b0ab80-3f8d-11e9-93e5-6ec30a4c32b6.png)
+![architecture diagram](https://user-images.githubusercontent.com/47039637/54006205-514ddd00-412a-11e9-9ca4-ec9cd81b5335.png)
 ***
  
