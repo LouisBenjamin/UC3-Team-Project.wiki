@@ -1,3 +1,13 @@
+**March 27, 2019** 
+
+We met to finish the unit tests and acceptance tests. We also worked on the signup and login page. 
+
+1) Unit tests - (assigned to Harish and Yu)
+2) Remaining acceptance tests (assigned to Oussama)
+3) Signup page - (assigned to Tashfia)
+
+***
+
 **February 22, 2019** 
 
 We had a team meeting which lasted for 45 minutes. We discussed tasks for sprint 3. 
